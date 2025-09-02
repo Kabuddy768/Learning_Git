@@ -1,1 +1,5 @@
 Emlpoyee Data
+
+When you find youself in Vim
+Click esc then  :wq thent enter
+
